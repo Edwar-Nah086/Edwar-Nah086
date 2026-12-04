@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 114" width="1120" height="114" role="img" aria-label="Continuar explorando los repositorios">
+  <defs>
+    <linearGradient id="borde"><stop stop-color="#68f7ed"/><stop offset=".5" stop-color="#a478fc"/><stop offset="1" stop-color="#f56cb0"/></linearGradient>
+  </defs>
+  <style>
+    .continuar { animation: luz 4s ease-in-out infinite; }
+    @keyframes luz { 0%, 100% { opacity: .68; } 50% { opacity: 1; } }
+    @media (prefers-reduced-motion: reduce) { .continuar { animation: none; } }
+  </style>
+  <path d="M20 1h1080l19 19v74l-19 19H20L1 94V20Z" fill="#140c28" stroke="url(#borde)" stroke-width="2"/>
+  <path d="M23 29h268l36 28-36 28H23m1074-56H829l-36 28 36 28h268" fill="none" stroke="#613a78" stroke-width="2"/>
+  <path d="M52 57h201m614 0h201" stroke="url(#borde)" stroke-width="3" stroke-dasharray="6 9"/>
+  <g class="continuar">
+    <path d="M368 31h384l24 26-24 26H368l-24-26Z" fill="#361a47" stroke="url(#borde)" stroke-width="2"/>
+    <text x="560" y="65" text-anchor="middle" font-family="Consolas, monospace" font-size="24" font-weight="bold" letter-spacing="4" fill="#ffdcf7">VER REPOSITORIOS</text>
+  </g>
+</svg>

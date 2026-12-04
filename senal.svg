@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 88" width="1120" height="88" role="img" aria-label="Actividad del perfil de Edwar Parrado">
+  <defs>
+    <linearGradient id="borde"><stop stop-color="#ff5da8"/><stop offset=".5" stop-color="#a273ff"/><stop offset="1" stop-color="#54f5ec"/></linearGradient>
+  </defs>
+  <style>
+    .onda { stroke-dasharray: 11 8; animation: onda 3s linear infinite; }
+    @keyframes onda { to { stroke-dashoffset: -38; } }
+    @media (prefers-reduced-motion: reduce) { .onda { animation: none; } }
+  </style>
+  <path d="M16 1h1088l15 15v55l-15 16H16L1 72V16Z" fill="#100b21" stroke="url(#borde)" stroke-width="2"/>
+  <path d="M47 46h107l17-9 14 17 21-31 18 43 14-20h82M798 46h86l17-9 14 17 21-31 18 43 14-20h110" fill="none" stroke="#6a437f" stroke-width="2"/>
+  <path class="onda" d="M47 46h107l17-9 14 17 21-31 18 43 14-20h82M798 46h86l17-9 14 17 21-31 18 43 14-20h110" fill="none" stroke="url(#borde)" stroke-width="2"/>
+  <path d="M345 20h427l16 24-16 24H345l-16-24Z" fill="#231436" stroke="#644079"/>
+  <text x="560" y="51" text-anchor="middle" font-family="Consolas, monospace" font-size="22" letter-spacing="6" font-weight="bold" fill="#f9d5ff">ACTIVIDAD EN GITHUB</text>
+</svg>

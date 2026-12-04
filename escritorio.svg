@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 484 160" width="484" height="160" role="img" aria-label="GESTIÓN DE ESCRITORIO">
+  <defs>
+    <linearGradient id="fondo"><stop stop-color="#100c22"/><stop offset="1" stop-color="#54313f"/></linearGradient>
+    <pattern id="grid" width="21" height="21" patternUnits="userSpaceOnUse"><path d="M0 21V0h21" fill="none" stroke="#ffc274" stroke-opacity=".14"/></pattern>
+  </defs>
+  <path d="M14 1h456l13 13v132l-13 13H14L1 146V14Z" fill="url(#fondo)" stroke="#ffc274" stroke-opacity=".64" stroke-width="2"/>
+  <path d="M287 2h181l14 13v130l-14 13H263V29Z" fill="url(#grid)"/>
+  <path d="M15 15h63m327 130h64M15 144h80" fill="none" stroke="#ffc274" stroke-width="2"/>
+  <path d="M27 45h8v8h-8zm14 2h4v4h-4z" fill="#ffc274"/>
+  <text x="25" y="86" font-family="Consolas, monospace" font-size="20" font-weight="bold" fill="#fff1ff">GESTIÓN DE ESCRITORIO</text>
+  <text x="26" y="111" font-family="Consolas, monospace" font-size="14" letter-spacing="1.4" fill="#ffc274">JAVA / SWING / MVC</text>
+  <path d="M299 37h153v94H299z" fill="#121329" stroke="#f9a56d" stroke-width="2"/><path d="M299 37h153v17H299z" fill="#755049"/><path d="M307 43h6v6h-6zm11 0h6v6h-6zm11 0h6v6h-6z" fill="#ffd6a1"/><path d="M312 64h42v57h-42zm51 0h76v13h-76zm0 20h76v37h-76z" fill="#2e2946"/><path d="M371 95h62m-62 8h62m-62 8h62m-39-24v34m18-34v34" stroke="#cda487" stroke-opacity=".7"/><path d="M319 75h24m-24 10h18m-18 10h24" stroke="#ffb87c" stroke-width="2"/>
+</svg>
