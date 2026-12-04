@@ -1,7 +1,7 @@
 <!-- Edwar Parrado · PERFIL DE GITHUB · CABINA DE 16 BITS -->
 
 <p align="center">
-  <img src="assets/cabina.svg" width="100%" alt="Edwar Parrado. Desarrollo full-stack, Java MVC y videojuegos 2D en C++. Cabina retro con el Observatorio del Alba Rota." />
+  <img src="cabina.svg" width="100%" alt="Edwar Parrado. Desarrollo full-stack, Java MVC y videojuegos 2D en C++. Cabina retro con el Observatorio del Alba Rota." />
 </p>
 
 <p align="center">
@@ -31,13 +31,13 @@ Mi proyecto actual es **El Receptáculo de las Siete Caídas**, un juego de acci
 <table>
   <tr>
     <td width="50%" valign="top">
-      <img src="assets/receptaculo.svg" width="100%" alt="Silueta de la catedral del Observatorio bajo una luna magenta" />
+      <img src="receptaculo.svg" width="100%" alt="Silueta de la catedral del Observatorio bajo una luna magenta" />
       <h3>⚔️ El Receptáculo de las Siete Caídas</h3>
       <p>Videojuego original de acción y plataformas 2D. Combina combate, jefes y escenarios góticos inspirados en la estética de 16 bits. La lógica del nivel y el render se mantienen en módulos separados.</p>
       <p><code>C++</code> · <code>Raylib</code> · <code>Pixel art</code></p>
     </td>
     <td width="50%" valign="top">
-      <img src="assets/control-acceso.svg" width="100%" alt="Ilustración de un lector de carnet QR" />
+      <img src="control-acceso.svg" width="100%" alt="Ilustración de un lector de carnet QR" />
       <h3>🛡️ Control de acceso y SST</h3>
       <p>Formularios de visitantes y gestión de empleados, con registro de documentos, generación de carnés QR y una consola administrativa con sesiones protegidas.</p>
       <p><code>PHP</code> · <code>MySQL PDO</code> · <code>JavaScript</code></p>
@@ -45,13 +45,13 @@ Mi proyecto actual es **El Receptáculo de las Siete Caídas**, un juego de acci
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <img src="assets/escritorio.svg" width="100%" alt="Consola de escritorio con una cuadrícula de registros" />
+      <img src="escritorio.svg" width="100%" alt="Consola de escritorio con una cuadrícula de registros" />
       <h3>🖥️ PQR y clientes nuevos</h3>
       <p>Aplicaciones de escritorio para registrar y consultar solicitudes, gestionar estados, seguir el proceso comercial y generar reportes.</p>
       <p><code>Java Swing</code> · <code>JDBC</code> · <code>MVC</code></p>
     </td>
     <td width="50%" valign="top">
-      <img src="assets/catalogo.svg" width="100%" alt="Ventana de un catálogo web con buscador" />
+      <img src="catalogo.svg" width="100%" alt="Ventana de un catálogo web con buscador" />
       <h3>🌐 Sitio corporativo y catálogo</h3>
       <p>Catálogo B2B con búsqueda, fichas de producto y formularios de contacto. Trabajo técnico sobre rutas, metadatos, sitemap y datos estructurados.</p>
       <p><code>PHP</code> · <code>JavaScript</code> · <code>Tailwind CSS</code></p>
@@ -127,7 +127,7 @@ modulos:
 ## Actividad
 
 <p align="center">
-  <img src="assets/senal.svg" width="100%" alt="Actividad en GitHub" />
+  <img src="senal.svg" width="100%" alt="Actividad en GitHub" />
 </p>
 
 <p align="center">
@@ -144,6 +144,7 @@ modulos:
 
 <p align="center">
   <a href="https://github.com/Edwar-Nah086?tab=repositories">
-    <img src="assets/creditos.svg" width="100%" alt="Continuar a los repositorios de Edwar Parrado" />
+    <img src="creditos.svg" width="100%" alt="Continuar a los repositorios de Edwar Parrado" />
   </a>
 </p>
+
