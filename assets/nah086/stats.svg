@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="150" viewBox="0 0 1000 150" role="img" aria-labelledby="title">
+<title id="title">Cuatro proyectos destacados: dos videojuegos y dos aplicaciones de escritorio; cuatro releases disponibles.</title>
+<defs>
+ <linearGradient id="bg" x2="100%" y2="100%"><stop stop-color="#101727"/><stop offset=".56" stop-color="#0a0e1c"/><stop offset="1" stop-color="#211124"/></linearGradient>
+ <linearGradient id="metal" x2="100%" y2="100%"><stop stop-color="#293d55"/><stop offset=".5" stop-color="#132033"/><stop offset="1" stop-color="#080d17"/></linearGradient>
+ <linearGradient id="ice" x2="100%" y2="0%"><stop stop-color="#70f7ed"/><stop offset="1" stop-color="#397ded"/></linearGradient>
+ <linearGradient id="pink" x2="100%" y2="100%"><stop stop-color="#fe70cb"/><stop offset="1" stop-color="#9c50fa"/></linearGradient>
+ <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#6683bb" stroke-opacity=".12"/></pattern>
+ <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><path d="M0 2H4" stroke="#0a0d14" stroke-opacity=".15"/></pattern>
+ <clipPath id="frame"><rect x="1" y="1" width="998" height="148" rx="14"/></clipPath>
+</defs>
+<style>
+ text{font-family:Arial,Helvetica,sans-serif} .mono{font-family:Consolas,'Courier New',monospace;letter-spacing:2px}
+ .pulse{animation:pulse 3s ease-in-out infinite} .sweep{animation:sweep 5s linear infinite} .dash{animation:dash 6s linear infinite} 
+ @keyframes pulse{0%,100%{opacity:.58}50%{opacity:1}}
+ @keyframes sweep{0%{transform:translateY(-65px);opacity:0} 15%,80%{opacity:.65}100%{transform:translateY(250px);opacity:0}}
+ @keyframes dash{to{stroke-dashoffset:-100}} @media(prefers-reduced-motion:reduce){.pulse,.sweep,.dash{animation:none}}
+</style>
+<g clip-path="url(#frame)">
+<rect width="1000" height="150" fill="url(#bg)"/><rect width="1000" height="150" fill="url(#grid)"/>
+<text x="28" y="30" class="mono" font-size="12" font-weight="bold" fill="#70f7ed">PORTAFOLIO // MÓDULOS PUBLICADOS</text>
+<text x="972" y="30" class="mono" font-size="10" fill="#acb7cb" text-anchor="end">EDICIÓN 2026</text>
+<g transform="translate(28 45)"><rect width="224" height="88" rx="7" fill="#0b1324" stroke="#374963"/><rect width="4" height="88" rx="2" fill="#70f7ed"/><text x="16" y="43" font-size="36" font-weight="bold" fill="#70f7ed">04</text><text x="16" y="65" class="mono" font-size="11" fill="#d2daeb" letter-spacing="0">PROYECTOS DESTACADOS</text></g><g transform="translate(268 45)"><rect width="224" height="88" rx="7" fill="#0b1324" stroke="#374963"/><rect width="4" height="88" rx="2" fill="#fe70cb"/><text x="16" y="43" font-size="36" font-weight="bold" fill="#fe70cb">02</text><text x="16" y="65" class="mono" font-size="11" fill="#d2daeb" letter-spacing="0">VIDEOJUEGOS</text></g><g transform="translate(508 45)"><rect width="224" height="88" rx="7" fill="#0b1324" stroke="#374963"/><rect width="4" height="88" rx="2" fill="#7dc4ff"/><text x="16" y="43" font-size="36" font-weight="bold" fill="#7dc4ff">02</text><text x="16" y="65" class="mono" font-size="11" fill="#d2daeb" letter-spacing="0">APPS DE ESCRITORIO</text></g><g transform="translate(748 45)"><rect width="224" height="88" rx="7" fill="#0b1324" stroke="#374963"/><rect width="4" height="88" rx="2" fill="#ffca83"/><text x="16" y="43" font-size="36" font-weight="bold" fill="#ffca83">04</text><text x="16" y="65" class="mono" font-size="11" fill="#d2daeb" letter-spacing="0">RELEASES DISPONIBLES</text></g>
+<rect width="1000" height="150" fill="url(#scan)" pointer-events="none"/>
+</g>
+<rect x="1.5" y="1.5" width="997" height="147" rx="14" stroke="#425578" stroke-width="1.5" fill="none"/>
+<path d="M16 44V16H44 M956 134h28v-28" fill="none" stroke="#70f7ed" stroke-width="2"/>
+</svg>

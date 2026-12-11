@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="103" viewBox="0 0 1000 103" role="img" aria-labelledby="title">
+<title id="title">Nah086 — continuar explorando repositorios.</title>
+<defs>
+ <linearGradient id="bg" x2="100%" y2="100%"><stop stop-color="#101727"/><stop offset=".56" stop-color="#0a0e1c"/><stop offset="1" stop-color="#211124"/></linearGradient>
+ <linearGradient id="metal" x2="100%" y2="100%"><stop stop-color="#293d55"/><stop offset=".5" stop-color="#132033"/><stop offset="1" stop-color="#080d17"/></linearGradient>
+ <linearGradient id="ice" x2="100%" y2="0%"><stop stop-color="#70f7ed"/><stop offset="1" stop-color="#397ded"/></linearGradient>
+ <linearGradient id="pink" x2="100%" y2="100%"><stop stop-color="#fe70cb"/><stop offset="1" stop-color="#9c50fa"/></linearGradient>
+ <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#6683bb" stroke-opacity=".12"/></pattern>
+ <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><path d="M0 2H4" stroke="#0a0d14" stroke-opacity=".15"/></pattern>
+ <clipPath id="frame"><rect x="1" y="1" width="998" height="101" rx="14"/></clipPath>
+</defs>
+<style>
+ text{font-family:Arial,Helvetica,sans-serif} .mono{font-family:Consolas,'Courier New',monospace;letter-spacing:2px}
+ .pulse{animation:pulse 3s ease-in-out infinite} .sweep{animation:sweep 5s linear infinite} .dash{animation:dash 6s linear infinite} 
+ @keyframes pulse{0%,100%{opacity:.58}50%{opacity:1}}
+ @keyframes sweep{0%{transform:translateY(-65px);opacity:0} 15%,80%{opacity:.65}100%{transform:translateY(250px);opacity:0}}
+ @keyframes dash{to{stroke-dashoffset:-100}} @media(prefers-reduced-motion:reduce){.pulse,.sweep,.dash{animation:none}}
+</style>
+<g clip-path="url(#frame)">
+<rect width="1000" height="103" fill="url(#bg)"/><rect width="1000" height="103" fill="url(#grid)"/>
+<path d="M0 59H1000M0 79H1000" stroke="#70f7ed" stroke-opacity=".15"/>
+<path d="M32 59H235M765 59H970" stroke="#fe70cb" stroke-dasharray="32 8" class="dash" stroke-width="2"/>
+<text x="500" y="37" text-anchor="middle" class="mono" font-size="11" fill="#70f7ed">NAH//086  ·  CONTINUAR EXPLORANDO</text>
+<text x="500" y="67" text-anchor="middle" font-size="23" font-weight="800" fill="#eef6ff">NEXT LEVEL<tspan fill="#fe70cb">_</tspan></text>
+<text x="500" y="88" text-anchor="middle" font-size="11" fill="#b8c5dc">Software, experimentos y nuevas historias.</text>
+<rect width="1000" height="103" fill="url(#scan)" pointer-events="none"/>
+</g>
+<rect x="1.5" y="1.5" width="997" height="100" rx="14" stroke="#425578" stroke-width="1.5" fill="none"/>
+<path d="M16 44V16H44 M956 87h28v-28" fill="none" stroke="#70f7ed" stroke-width="2"/>
+</svg>
