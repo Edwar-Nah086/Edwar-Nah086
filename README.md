@@ -2,18 +2,56 @@
 <div align="center">
   <img src="assets/nah086/hero.svg" width="100%" alt="Edwar Parrado · Nah086 · Desarrollo de software: web, escritorio y videojuegos. Código útil. Mundos propios." />
 
+  <!-- Cada botón es un enlace nativo, no una simulación de clic dentro de un SVG. -->
   <p>
-    <a href="#perfil"><b>01 / Perfil</b></a>
-    · <a href="#proyectos"><b>02 / Proyectos</b></a>
-    · <a href="#tecnologias"><b>03 / Tecnologías</b></a>
-    · <a href="#actividad"><b>04 / Actividad</b></a>
+    <a href="#perfil"><img src="assets/nah086/menu-perfil.svg" width="154" alt="01 / PERFIL"/></a>
+    <a href="#proyectos"><img src="assets/nah086/menu-proyectos.svg" width="154" alt="02 / PROYECTOS"/></a>
+    <a href="#tecnologías"><img src="assets/nah086/menu-tecnologias.svg" width="154" alt="03 / STACK"/></a>
+    <a href="#actividad"><img src="assets/nah086/menu-actividad.svg" width="154" alt="04 / ACTIVIDAD"/></a>
   </p>
+  <p><sub>SELECCIONA UN CANAL · Usa los botones para navegar o abre un modo abajo.</sub></p>
   <p>
     <a href="https://github.com/Edwar-Nah086"><img alt="Seguidores en GitHub" src="https://img.shields.io/github/followers/Edwar-Nah086?style=flat-square&amp;logo=github&amp;label=Seguidores&amp;labelColor=141c30&amp;color=70f7ed" /></a>
     <a href="https://github.com/Edwar-Nah086?tab=repositories"><img alt="Repositorios públicos" src="https://img.shields.io/badge/Explorar-repositorios-fe70cb?style=flat-square&amp;logo=github&amp;labelColor=141c30" /></a>
     <img alt="Visitas al perfil" src="https://komarev.com/ghpvc/?username=Edwar-Nah086&amp;label=Visitas&amp;color=397ded&amp;style=flat-square" />
   </p>
 </div>
+
+### 🎮 SELECT MODE · Terminal NAH//086
+
+<details>
+<summary><b>🕹️ 01 / GAME ZONE — Elegir videojuego</b></summary>
+
+| Selección | Modo | Acciones |
+| :--- | :--- | :--- |
+| **RMp · Rift Motor Protocol** | Carreras 3D / Cyberpunk | [Ficha de juego](https://github.com/Edwar-Nah086/RMp) · [Descargar ↓](https://github.com/Edwar-Nah086/RMp/releases/latest) |
+| **LPG · Liga del Pulso** | Lucha 2D / Arcade | [Ficha de juego](https://github.com/Edwar-Nah086/LPG) · [Descargar ↓](https://github.com/Edwar-Nah086/LPG/releases/latest) |
+| **El Receptáculo de las Siete Caídas** | Acción / Plataformas | [Abrir laboratorio creativo](#laboratorio-creativo) |
+
+</details>
+
+<details>
+<summary><b>🧰 02 / UTILITY LAB — Elegir aplicación</b></summary>
+
+| Selección | Modo | Acciones |
+| :--- | :--- | :--- |
+| **PDF MASTER** | Documentos y OCR local | [Ver proyecto](https://github.com/Edwar-Nah086/PDF-MASTER) · [Descargar ↓](https://github.com/Edwar-Nah086/PDF-MASTER/releases/latest) |
+| **AudREd** | Monitor y diagnóstico de red | [Ver proyecto](https://github.com/Edwar-Nah086/AudRed) · [Descargar ↓](https://github.com/Edwar-Nah086/AudRed/releases/latest) |
+
+</details>
+
+<details>
+<summary><b>📡 03 / SYSTEM LOG — Explorar el perfil</b></summary>
+
+- [Perfil y especialidades](#perfil)
+- [Software aplicado](#software-aplicado)
+- [Tecnologías y herramientas](#tecnologías)
+- [Estadísticas y descargas](#actividad)
+- [Todos los repositorios públicos](https://github.com/Edwar-Nah086?tab=repositories)
+
+</details>
+
+<sub>Abre y cierra cada modo pulsando su nombre. Los enlaces llevan directamente a la documentación o a las últimas versiones publicadas.</sub>
 
 ## Perfil
 

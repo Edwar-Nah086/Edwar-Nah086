@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="188" height="58" viewBox="0 0 188 58" role="img">
+<title>03 / STACK</title>
+<style>
+text{font-family:Consolas,'Courier New',monospace}
+.dot{animation:signal 2.5s ease-in-out infinite}
+@keyframes signal{0%,100%{opacity:.6}50%{opacity:1}}
+@media(prefers-reduced-motion:reduce){.dot{animation:none}}
+</style>
+<rect x="1" y="1" width="186" height="56" rx="8" fill="#101727" stroke="#425578"/>
+<path d="M9 40V11H38M148 47h31V20" fill="none" stroke="#7dc4ff" stroke-width="1.3"/>
+<path d="M50 9v40" stroke="#425578"/>
+<g fill="none" stroke="#7dc4ff" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="m24 18-9 9 9 9m8-18 9 9-9 9m-3-20-3 23"/></g>
+<text x="61" y="21" font-size="9" fill="#7dc4ff" letter-spacing="1.5">CANAL 03</text>
+<text x="61" y="40" font-size="15" font-weight="bold" fill="#eef7ff">STACK</text>
+<circle cx="174" cy="12" r="3" fill="#7dc4ff" class="dot"/>
+</svg>
